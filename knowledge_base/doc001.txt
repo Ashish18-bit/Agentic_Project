@@ -1,0 +1,12 @@
+'id': 'doc_001',
+'topic': 'Shipping Policy',
+'text':
+We offer standard and express shipping options for all orders.
+Standard shipping typically takes 3 to 7 business days depending on the delivery location.
+Orders above Rs.999 qualify for free standard shipping across India.
+Orders are processed within 24 hours of successful payment confirmation.
+Shipping timelines may vary during festivals, sales, or unexpected logistics delays.
+Customers receive a tracking ID once the order has been shipped.
+Shipping charges are calculated based on weight, delivery speed, and destination.
+We currently ship to most pin codes across India.
+International shipping is not available in Phase 1.

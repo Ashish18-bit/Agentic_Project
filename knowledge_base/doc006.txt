@@ -1,0 +1,9 @@
+'id': 'doc_006',
+'topic': 'Delivery Timeline',
+'text':
+Estimated delivery time depends on product availability and delivery location.
+Metro cities typically receive deliveries within 3 to 5 business days.
+Non-metro locations may require 5 to 8 business days.
+Delivery time may increase during high demand seasons or extreme weather conditions.
+Customers receive delivery date estimates during checkout.
+Delays may occur due to courier service disruptions.

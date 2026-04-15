@@ -1,0 +1,8 @@
+'id': 'doc_008',
+'topic': 'Product Categories',
+'text': 
+We offer products across multiple categories including electronics,
+fashion, home appliances, books, and accessories.
+Each category includes detailed product descriptions, images, and specifications.
+Customers can filter products based on price, ratings, brand, and availability.
+Product availability may vary depending on stock levels.

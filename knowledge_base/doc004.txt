@@ -1,0 +1,11 @@
+'id': 'doc_004',
+'topic': 'Payment Methods',
+'text': """
+We support multiple payment options including credit card,
+debit card, net banking, UPI, and cash on delivery (COD).
+UPI payments are processed instantly.
+Cash on delivery is available for orders below Rs.5000.
+All payments are secured using encrypted payment gateways.
+Customers must ensure sufficient balance before placing orders.
+Failed transactions are automatically refunded within 3 business days.
+Customers can save preferred payment methods securely.

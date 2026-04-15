@@ -1,0 +1,9 @@
+'id': 'doc_007',
+'topic': 'Cancellation Policy',
+'text':
+Orders can be cancelled before shipment confirmation.
+Once the order is shipped, cancellation is not possible.
+Customers can cancel orders from their account dashboard.
+Refunds for cancelled orders are processed within 5 business days.
+Bulk orders may not be eligible for cancellation.
+Repeated cancellations may lead to account review.

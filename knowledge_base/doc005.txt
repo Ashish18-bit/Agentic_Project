@@ -1,0 +1,8 @@
+'id': 'doc_005',
+'topic': 'Order Tracking',
+'text':
+Customers can track their orders using the tracking ID provided via email or SMS.
+Tracking information becomes active within 24 hours after dispatch.
+Order status includes: Processing, Shipped, Out for delivery, Delivered.
+Customers can log into their account to view real-time order updates.
+If tracking information is unavailable, customers should wait 24 hours before contacting support.

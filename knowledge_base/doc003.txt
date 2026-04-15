@@ -1,0 +1,10 @@
+'id': 'doc_003',
+'topic': 'Refund Policy',
+'text':
+Refunds are initiated once the returned product passes quality inspection.
+Refund processing takes 5 to 7 business days.
+Refunds are credited using the original payment method.
+If the original payment method is unavailable, refunds may be issued as store credit.
+Shipping charges are non-refundable unless the return is due to seller error.
+Customers receive email confirmation once refund is processed.
+Refund delays may occur due to bank processing timelines.

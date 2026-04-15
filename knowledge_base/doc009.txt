@@ -1,0 +1,9 @@
+'id': 'doc_009',
+'topic': 'Warranty Policy',
+'text': """
+Certain products include manufacturer warranty.
+Warranty duration varies between 6 months to 2 years.
+Warranty claims must be processed through authorized service centers.
+Physical damage and misuse are not covered under warranty.
+Customers should retain invoice copy for warranty verification.
+Warranty terms vary depending on brand guidelines.

@@ -1,0 +1,11 @@
+'id': 'doc_002',
+'topic': 'Return Policy',
+'text':
+Customers may request a return within 7 days of delivery.
+Items must be unused, undamaged, and returned with original packaging.
+Products such as innerwear, perishable goods, and customized items are not eligible for return.
+Return requests must be initiated through the customer account dashboard.
+The return pickup is scheduled within 48 hours of approval.
+If pickup service is not available in the customer location,
+customers may be required to ship the product manually.
+Return requests are verified before approval to prevent misuse.

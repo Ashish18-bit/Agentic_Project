@@ -1,0 +1,9 @@
+'id': 'doc_010',
+'topic': 'Account & Support Help',
+'text':
+Customers can create an account using email or mobile number.
+Account dashboard allows order tracking, returns, and profile updates.
+Customers can contact support via chat or email.
+Support response time is typically within 24 hours.
+Password reset option is available on login page.
+Customers should keep login credentials secure.
